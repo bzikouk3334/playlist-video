@@ -1,1 +1,88 @@
-blackpink-video-call.json
+{
+  "version": 1,
+  "enabled": true,
+  "categories": [
+    {
+      "id": "lisa",
+      "name": "Lisa",
+      "enabled": true,
+      "videos": [
+        {
+          "id": "lisa_01",
+          "title": "Lisa Call 1",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/Lisaa-video_1.mp4",
+          "isLocked": false
+        },
+        {
+          "id": "lisa_02",
+          "title": "Lisa Call 2",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/Lisaa-video_2.mp4",
+          "isLocked": true
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "name": "Rosé",
+      "enabled": true,
+      "videos": [
+        {
+          "id": "rose_01",
+          "title": "Rose Call 1",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/Rose-video_1.mp4",
+          "isLocked": false
+        },
+        {
+          "id": "rose_02",
+          "title": "Rose Call 2",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/Rose-video_2.mp4",
+          "isLocked": false
+        },
+        {
+          "id": "rose_03",
+          "title": "Rose Call 3",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/Rose-video_3.mp4",
+          "isLocked": true
+        },
+        {
+          "id": "rose_04",
+          "title": "Rose Call 4",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/Rose-video_4.mp4",
+          "isLocked": true
+        },
+        {
+          "id": "rose_05",
+          "title": "Rose Call 5",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/Rose-video_5.mp4",
+          "isLocked": true
+        }
+      ]
+    },
+    {
+      "id": "jisoo",
+      "name": "Jisoo",
+      "enabled": true,
+      "videos": [
+        {
+          "id": "jisoo_01",
+          "title": "jisoo Call 1",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/JISOO-video.mp4",
+          "isLocked": false
+        }
+      ]
+    },
+    {
+      "id": "blackpink",
+      "name": "All Members",
+      "enabled": true,
+      "videos": [
+        {
+          "id": "blackpink_01",
+          "title": "Group Video Call",
+          "file": "https://bzikouk3334.github.io/playlist-video/video/all-mambers.mp4",
+          "isLocked": false
+        }
+      ]
+    }
+  ]
+}
